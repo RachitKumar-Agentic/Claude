@@ -1,0 +1,14 @@
+[project]
+name = "hostingfastapi"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "fastapi>=0.165.0",
+    "openai>=3.62.2",
+    "pathlib>=1.0.1",
+    "pydantic>=2.14.4",
+    "python-dotenv>=1.2.4",
+    "uvicorn>=0.55.0",
+]
